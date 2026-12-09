@@ -1,6 +1,6 @@
 # 루미아 서바이벌 공개 릴리스
 
-**[0.024 Windows 설치기 다운로드](https://github.com/jklsdn12/lumia-survivor-releases/releases/download/v0.024/LumiaSurvivor-0.024-Setup-x64.exe)** · [무설치 ZIP](https://github.com/jklsdn12/lumia-survivor-releases/releases/download/v0.024/LumiaSurvivor-0.024-Windows-x64.zip) · [설치 안내와 패치노트](https://github.com/jklsdn12/lumia-survivor-releases/releases/tag/v0.024)
+**[0.024r1 Windows 설치기 다운로드](https://github.com/jklsdn12/lumia-survivor-releases/releases/download/v0.024-r1/LumiaSurvivor-0.024-r1-Setup-x64.exe)** · [무설치 ZIP](https://github.com/jklsdn12/lumia-survivor-releases/releases/download/v0.024-r1/LumiaSurvivor-0.024-r1-Windows-x64.zip) · [설치 안내와 패치노트](https://github.com/jklsdn12/lumia-survivor-releases/releases/tag/v0.024-r1)
 
 본 게임은 팬이 제작한 비공식 팬게임이며, ㈜님블뉴런과는 관련이 없습니다.
 
