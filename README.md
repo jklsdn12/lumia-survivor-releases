@@ -1,8 +1,8 @@
 # 루미아 서바이벌 공개 릴리스
 
-**[0.028 베타 Windows 설치기](https://github.com/jklsdn12/lumia-survivor-releases/releases/download/beta-v0.028/LumiaSurvivor-0.028-Beta-Windows-x64-Setup.exe)** · [무설치 ZIP](https://github.com/jklsdn12/lumia-survivor-releases/releases/download/beta-v0.028/LumiaSurvivor-0.028-Beta-Windows-x64.zip) · [설치 안내와 패치노트](https://github.com/jklsdn12/lumia-survivor-releases/releases/tag/beta-v0.028)
+**[0.028 베타 r1 Windows 설치기](https://github.com/jklsdn12/lumia-survivor-releases/releases/download/beta-v0.028-r1/LumiaSurvivor-0.028-r1-Beta-Windows-x64-Setup.exe)** · [무설치 ZIP](https://github.com/jklsdn12/lumia-survivor-releases/releases/download/beta-v0.028-r1/LumiaSurvivor-0.028-r1-Beta-Windows-x64.zip) · [설치 안내와 패치노트](https://github.com/jklsdn12/lumia-survivor-releases/releases/tag/beta-v0.028-r1)
 
-기존 0.027 베타 이용자는 타이틀에서 **업데이트 확인 → 업데이트 후 다시 시작**으로 바로 갱신할 수 있습니다(기존 세이브 유지). 알파 이용자는 베타를 새 폴더에 설치해 주세요. 알파와 베타의 저장 데이터는 서로 호환되지 않습니다. 0.028 베타에서는 전투 요약 외부 자동 전송 기능이 비활성화되어 있습니다.
+기존 0.027~0.028 베타 이용자는 타이틀에서 **업데이트 확인 → 업데이트 후 다시 시작**으로 바로 갱신할 수 있습니다(기존 세이브 유지). 알파 이용자는 베타를 새 폴더에 설치해 주세요. 알파와 베타의 저장 데이터는 서로 호환되지 않습니다. 0.028 베타 계열에서는 전투 요약 외부 자동 전송 기능이 비활성화되어 있습니다.
 
 본 게임은 팬이 제작한 비공식 팬게임이며, ㈜님블뉴런과는 관련이 없습니다.
 
